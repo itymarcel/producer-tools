@@ -1,0 +1,58 @@
+*, *::before, *::after { box-sizing: border-box; }
+:root { --accent: #FF5A00; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 400 clamp(20px, 1.25vw, 30px)/1.1875 "Neue Montreal", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #000;
+  background: #DEDEDE;
+}
+h1, h2, p { margin: 0; font-weight: 400; font-size: inherit; }
+h2, b { font-weight: 800; }
+a { color: inherit; text-decoration: none; border-bottom: 1px solid currentcolor; }
+a:hover { border-bottom-color: transparent; }
+
+.wrap { width: calc(100% - 40px); margin: 0 auto; }
+.crumbs { padding-top: 20px; font-size: 16px; }
+.title { padding-top: 20px; font-size: clamp(48px, 7.03vw, 160px); line-height: 0.9; }
+.large { margin-top: clamp(16px, 1.68vw, 43px); max-width: 30em; font: 400 clamp(28px, 2.81vw, 72px)/1 "Times Now", "Times New Roman", Times, serif; }
+.large a { border-bottom-width: 2px; }
+
+main.wrap { margin-top: 60px; }
+.tool { padding: 60px 0; border: solid currentcolor; border-width: 1px 0; }
+.tool + .tool { border-top: 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+.text h2 { margin-bottom: 0.6em; }
+.text p + p, .text table + p { margin-top: 1.1875em; }
+
+.keyboard { display: block; width: 100%; max-width: 1100px; height: auto; }
+.cta { margin-top: 40px; }
+.button { display: inline-block; padding: 14px 22px; border: 0; border-radius: 999px; color: #FFF; background: #000; }
+.button:hover { background: var(--accent); }
+.note { margin-top: 12px; font-size: 16px; max-width: 40em; }
+
+table { border-collapse: collapse; }
+th, td { padding: 6px 18px 6px 0; text-align: left; font-weight: 400; border-bottom: 1px solid #BDBDBD; }
+th[scope="row"], thead th, th[scope="col"] { font-weight: 800; }
+.hub { width: 100%; font-size: 18px; }
+.hub td, .hub th { padding: 8px 12px 8px 0; }
+.keys { line-height: 1.6; }
+.keys a, .keys span { margin-right: 1ch; white-space: nowrap; }
+.keys span { font-weight: 800; }
+.modes p { max-width: 40em; }
+
+.footer { display: flex; flex-wrap: wrap; gap: 10px 2ch; padding-top: 20px; padding-bottom: 20px; }
+.footer span { margin-left: auto; }
+
+@media (max-width: 767px) {
+  .wrap { width: calc(100% - 20px); }
+  .crumbs { padding-top: 12px; }
+  .title { padding-top: 12px; font-size: 48px; }
+  .large { margin-top: 24px; font-size: 28px; }
+  .tool { padding: 40px 0; }
+  .grid { grid-template-columns: 1fr; }
+  .grid > * + * { margin-top: 40px; }
+  .hub { display: block; overflow-x: auto; }
+  .footer span { width: 100%; margin-left: 0; }
+}

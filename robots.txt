@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://producertools.hypersuper.uk/sitemap.xml
+Sitemap: https://producertools.hypersuper.uk/scales/sitemap.xml

@@ -1,0 +1,23 @@
+# Producer Tools
+
+> Free, open-source tools for music producers, made by finji (mcut3000). No accounts, no subscriptions, and the source code is public on GitHub. The collection: soundwatch, an audio reactive music visualizer for macOS; PhysKit, a drum machine plugin (AU/VST3) for macOS; Piano Scales, a piano scale and mode reference that runs in the browser; and Webcam to MIDI, a hand tracking MIDI controller for macOS and Windows.
+
+All tools are free to download and use. Each one is a separate GitHub repository with its own releases.
+
+## Tools
+
+- [soundwatch](https://producertools.hypersuper.uk/#soundwatch): A free, audio reactive music visualizer for macOS 14.2 or later (Apple Silicon and Intel). It captures whatever the Mac is playing, on any output device, with no virtual audio driver to set up (no BlackHole or Loopback), and it never alters the sound. Works with Spotify, Apple Music, YouTube or a DAW. Producers screen-record it for Instagram Reels, TikToks, release teasers and live visuals, or float it over a stream. Several presets, including Acid Garden, Green Chladni, City Wave and Ember Phase. Download: [latest release](https://github.com/itymarcel/soundwatch/releases/latest). Source: [github.com/itymarcel/soundwatch](https://github.com/itymarcel/soundwatch).
+- [PhysKit](https://producertools.hypersuper.uk/#physkit): A free, pad-based drum machine plugin for macOS (Apple Silicon only), as AU, VST3 and Standalone. It plays the drum kits from Logic Pro's Drum Kit Designer, or your own samples, in any DAW, with a channel strip per pad and a Physics control that models how a real drummer hits the kit. Needs Logic Pro installed for the Drum Kit Designer kits; no samples are included. Download: [latest release](https://github.com/itymarcel/physkit/releases/latest). Source: [github.com/itymarcel/physkit](https://github.com/itymarcel/physkit).
+- [Piano Scales](https://piano-scales-production.up.railway.app/): A free piano scale and mode reference in the browser. A two-octave keyboard shows any key in all seven modes (Major/Ionian, Dorian, Phrygian, Lydian, Mixolydian, Minor/Aeolian, Locrian), plays them, and has a chord progression builder. Can be added to a phone's home screen and used offline. Links like `https://piano-scales-production.up.railway.app/#d-dorian` open a given scale. Source: [github.com/itymarcel/piano-scales](https://github.com/itymarcel/piano-scales).
+- [Webcam to MIDI](https://producertools.hypersuper.uk/#webcam-to-midi): A free hand tracking MIDI controller for macOS (Apple Silicon and Intel) and Windows 10/11. It tracks the index fingertip with the webcam and sends its position as MIDI CC 20 (left to right) and CC 21 (bottom to top), to map to a filter, a send or any knob in a DAW. Tracking runs on the computer and the app makes no network requests. Windows needs loopMIDI. Download: [latest release](https://github.com/itymarcel/webcam-to-midi/releases/latest). Source: [github.com/itymarcel/webcam-to-midi](https://github.com/itymarcel/webcam-to-midi).
+
+## Scales
+
+- [Piano scales and modes in every key](https://producertools.hypersuper.uk/scales/): Every major and minor scale and all seven modes in all 12 keys, each on its own page with the notes on a keyboard, degrees, step pattern, the triads and seventh chords in the key, and the scales that share its notes. Pages follow the pattern `https://producertools.hypersuper.uk/scales/<root>-<mode>/`, for example [D Dorian](https://producertools.hypersuper.uk/scales/d-dorian/), [C# minor](https://producertools.hypersuper.uk/scales/c-sharp-minor/) and [Bb major](https://producertools.hypersuper.uk/scales/b-flat-major/).
+
+## Optional
+
+- [Author on GitHub](https://github.com/itymarcel)
+- [finji on SoundCloud](https://soundcloud.com/finji-1)
+- [finji on Instagram](https://www.instagram.com/itisfinji/)
+- [Support the tools: Buy me a coffee](https://buymeacoffee.com/mcut3000)
